@@ -6,12 +6,13 @@
 
 *Audit source code, secrets, deployment/CI configs, and transitive dependencies into one evidence-backed ship decision—without executing uploaded code or leaking secrets to external APIs.*
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-reposentry--psi.vercel.app-0F766E)](https://reposentry-psi.vercel.app)
 [![Tests](https://img.shields.io/badge/Backend%20Tests-29%20Passing-0F766E)](#verification--tests)
 [![Frontend](https://img.shields.io/badge/Frontend%20Build-React%20%2B%20Vite%20%2B%20Tailwind-141413)](#tech-stack)
 [![Zero Execution](https://img.shields.io/badge/Static%20Sandbox-Zero%20Code%20Execution-0F766E)](#security-guarantees)
 [![License](https://img.shields.io/badge/License-MIT-6B6B65)](LICENSE)
 
-[Architecture](docs/ARCHITECTURE.md) · [Security Rules Reference](docs/SECURITY_RULES.md) · [Quick Start](#quick-start) · [Deployment](#deployment)
+[**Live App**](https://reposentry-psi.vercel.app) · [Architecture](docs/ARCHITECTURE.md) · [Security Rules Reference](docs/SECURITY_RULES.md) · [Quick Start](#quick-start) · [Deployment](#deployment)
 
 </div>
 
