@@ -1,2 +1,16 @@
+[project]
+name = "reposentry"
+version = "1.0.0"
+description = "Deterministic pre-deployment security auditing platform and Release Readiness Gate."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "pydantic>=2.7.0",
+    "PyYAML>=6.0.1",
+    "packaging>=24.0",
+    "python-multipart>=0.0.9",
+]
+
 [tool.vercel]
 entrypoint = "server:app"
