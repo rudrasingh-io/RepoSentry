@@ -1,0 +1,188 @@
+{
+  "dataset_version": "2026-12-16.2",
+  "source_notes": "Curated local snapshot of documented OSV/NVD/GHSA advisories for offline deterministic SCA.",
+  "advisories": [
+    {
+      "ecosystem": "pypi",
+      "package": "pyyaml",
+      "advisory_id": "CVE-2020-14343",
+      "affected_specifiers": ["<5.4"],
+      "fixed_version": "5.4",
+      "severity": "CRITICAL",
+      "summary": "Arbitrary code execution via yaml.load / FullLoader on untrusted YAML input.",
+      "recommended_baseline": "6.0.1"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "flask",
+      "advisory_id": "CVE-2023-30861",
+      "affected_specifiers": ["<2.2.5", ">=2.3.0,<2.3.2"],
+      "fixed_version": "2.3.2",
+      "severity": "HIGH",
+      "summary": "Potential disclosure of permanent session cookie due to missing Vary: Cookie header.",
+      "recommended_baseline": "3.0.0"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "urllib3",
+      "advisory_id": "CVE-2024-37891",
+      "affected_specifiers": ["<1.26.19", ">=2.0.0,<2.2.2"],
+      "fixed_version": "2.2.2",
+      "severity": "MEDIUM",
+      "summary": "Proxy-Authorization header not stripped on cross-origin redirects.",
+      "recommended_baseline": "2.2.2"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "jinja2",
+      "advisory_id": "CVE-2024-22195",
+      "affected_specifiers": ["<3.1.3"],
+      "fixed_version": "3.1.6",
+      "severity": "MEDIUM",
+      "summary": "HTML attribute injection via xmlattr filter when keys contain spaces.",
+      "recommended_baseline": "3.1.6"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "requests",
+      "advisory_id": "CVE-2023-32681",
+      "affected_specifiers": ["<2.31.0"],
+      "fixed_version": "2.32.3",
+      "severity": "MEDIUM",
+      "summary": "Proxy-Authorization header leak to destination servers on HTTPS redirects.",
+      "recommended_baseline": "2.32.3"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "werkzeug",
+      "advisory_id": "CVE-2023-25577",
+      "affected_specifiers": ["<2.2.3"],
+      "fixed_version": "3.0.6",
+      "severity": "HIGH",
+      "summary": "Unbounded multipart form data parsing leading to resource exhaustion.",
+      "recommended_baseline": "3.0.6"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "aiohttp",
+      "advisory_id": "CVE-2024-23334",
+      "affected_specifiers": ["<3.9.2"],
+      "fixed_version": "3.9.4",
+      "severity": "HIGH",
+      "summary": "Directory traversal via static routes when follow_symlinks=True.",
+      "recommended_baseline": "3.10.11"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "cryptography",
+      "advisory_id": "CVE-2024-26130",
+      "affected_specifiers": [">=38.0.0,<42.0.4"],
+      "fixed_version": "42.0.4",
+      "severity": "HIGH",
+      "summary": "NULL pointer dereference in pkcs12.serialize_key_and_certificates.",
+      "recommended_baseline": "43.0.0"
+    },
+    {
+      "ecosystem": "pypi",
+      "package": "pillow",
+      "advisory_id": "CVE-2024-28219",
+      "affected_specifiers": ["<10.3.0"],
+      "fixed_version": "10.3.0",
+      "severity": "HIGH",
+      "summary": "Buffer overflow in _imagingcms.c via unsafe strcpy usage.",
+      "recommended_baseline": "10.4.0"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "advisory_id": "CVE-2021-23337",
+      "affected_specifiers": ["<4.17.21"],
+      "fixed_version": "4.17.21",
+      "severity": "HIGH",
+      "summary": "Command injection vulnerability in lodash template function.",
+      "recommended_baseline": "4.17.21"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "jsonwebtoken",
+      "advisory_id": "CVE-2022-23539",
+      "affected_specifiers": ["<9.0.0"],
+      "fixed_version": "9.0.0",
+      "severity": "HIGH",
+      "summary": "Insecure default algorithm / unrestricted key type verification flaws.",
+      "recommended_baseline": "9.0.2"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "axios",
+      "advisory_id": "CVE-2021-3749",
+      "affected_specifiers": ["<=0.21.1"],
+      "fixed_version": "1.7.4",
+      "severity": "HIGH",
+      "summary": "Regular expression denial of service (ReDoS) in trim utility.",
+      "recommended_baseline": "1.7.4"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "minimist",
+      "advisory_id": "CVE-2021-44906",
+      "affected_specifiers": ["<=1.2.5"],
+      "fixed_version": "1.2.8",
+      "severity": "CRITICAL",
+      "summary": "Prototype pollution via crafted CLI argument keys.",
+      "recommended_baseline": "1.2.8"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ejs",
+      "advisory_id": "CVE-2024-33883",
+      "affected_specifiers": ["<3.1.10"],
+      "fixed_version": "3.1.10",
+      "severity": "HIGH",
+      "summary": "Prototype pollution and potential template injection in ejs.",
+      "recommended_baseline": "3.1.10"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "handlebars",
+      "advisory_id": "CVE-2019-19919",
+      "affected_specifiers": ["<4.3.0"],
+      "fixed_version": "4.7.10",
+      "severity": "HIGH",
+      "summary": "Prototype pollution in handlebars template compilation.",
+      "recommended_baseline": "4.7.10"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "ws",
+      "advisory_id": "CVE-2024-37890",
+      "affected_specifiers": ["<8.17.1"],
+      "fixed_version": "8.17.1",
+      "severity": "MEDIUM",
+      "summary": "Denial of service when handling HTTP headers exceeding maxHeadersCount.",
+      "recommended_baseline": "8.18.1"
+    },
+    {
+      "ecosystem": "npm",
+      "package": "tar",
+      "advisory_id": "CVE-2026-31802",
+      "affected_specifiers": ["<7.5.11"],
+      "fixed_version": "7.5.19",
+      "severity": "HIGH",
+      "summary": "Symlink/hardlink arbitrary file overwrite outside extraction root.",
+      "recommended_baseline": "7.5.19"
+    }
+  ],
+  "recommended_baselines": {
+    "pypi": {
+      "fastapi": "0.115.0",
+      "uvicorn": "0.30.0",
+      "pydantic": "2.7.0",
+      "django": "5.0.0"
+    },
+    "npm": {
+      "express": "4.19.2",
+      "react": "18.3.1"
+    }
+  }
+}

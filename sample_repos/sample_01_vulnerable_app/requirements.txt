@@ -1,0 +1,4 @@
+flask==2.0.1
+pyyaml==5.3.1
+requests
+fastapi==0.115.0

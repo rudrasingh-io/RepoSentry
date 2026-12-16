@@ -1,0 +1,13 @@
+policy_id: staging_review
+name: Staging / Pre-Release Review
+description: Permits minor non-secret HIGH findings up to threshold while still blocking CRITICAL findings, production secrets, and critical cross-layer exposures.
+max_critical: 0
+max_high: 2
+max_medium: 10
+block_on_secrets: true
+block_on_critical_correlation: true
+block_on_verified_high_advisory: false
+block_test_context: false
+downgrade_test_context: true
+warn_on_unpinned_deps: true
+allow_info_on_pass: true

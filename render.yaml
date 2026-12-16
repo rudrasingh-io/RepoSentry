@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: reposentry
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: REPOSENTRY_DB_PATH
+        value: /tmp/reposentry.db

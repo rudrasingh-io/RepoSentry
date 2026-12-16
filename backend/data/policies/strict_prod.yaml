@@ -1,0 +1,13 @@
+policy_id: strict_prod
+name: Strict Production Gate
+description: Blocks release on any production/deployment CRITICAL or HIGH finding, exposed secrets, verified HIGH/CRITICAL dependency CVEs, or CRITICAL cross-layer correlated risks.
+max_critical: 0
+max_high: 0
+max_medium: 3
+block_on_secrets: true
+block_on_critical_correlation: true
+block_on_verified_high_advisory: true
+block_test_context: false
+downgrade_test_context: true
+warn_on_unpinned_deps: true
+allow_info_on_pass: true
