@@ -12,7 +12,7 @@
 [![Zero Execution](https://img.shields.io/badge/Static%20Sandbox-Zero%20Code%20Execution-0F766E)](#security-guarantees)
 [![License](https://img.shields.io/badge/License-MIT-6B6B65)](LICENSE)
 
-[**Live App**](https://reposentry-psi.vercel.app) · [Architecture](docs/ARCHITECTURE.md) · [Security Rules Reference](docs/SECURITY_RULES.md) · [Quick Start](#quick-start) · [Deployment](#deployment)
+[**Live App**](https://reposentry-psi.vercel.app) · [Engineering Journey](docs/ENGINEERING_JOURNEY.md) · [Architecture](docs/ARCHITECTURE.md) · [Security Rules Reference](docs/SECURITY_RULES.md) · [Quick Start](#quick-start) · [Deployment](#deployment)
 
 </div>
 
@@ -28,6 +28,20 @@ RepoSentry acts as an automated **Release Readiness Gate** tailored for pre-depl
 2. **Evaluates Configurable Policies** — Ships with `strict_prod` and `staging_review` presets plus a live **Policy Studio** simulator that explains the exact rule behind every `PASS`, `WARNING`, or `BLOCKED` verdict.
 3. **Prioritizes Fixes (`Fastest Path to PASS`)** — Groups noisy transitive alerts, traces compound attack chains (`CORR-001`..`CORR-003`), and provides language-aware **Suggested Fix Diffs**.
 4. **Proves Remediation** — Upload a patched archive in **Before-and-After Verification** to diff **Resolved**, **Remaining**, and **Newly Introduced** findings even when line numbers shift.
+
+---
+
+## Visual Walkthrough
+
+> Deep dive into tradeoffs, benchmark lessons, and verification steps: **[Engineering Journey & Case Study](docs/ENGINEERING_JOURNEY.md)**
+
+| Gate Launcher & Sample Benchmarks | `BLOCKED` Verdict & Cross-Layer Graph |
+|---|---|
+| ![RepoSentry Launcher](docs/assets/00_new_scan_launcher.png) | ![Overview Blocked](docs/assets/01_overview_blocked.png) |
+
+| Masked Secret Evidence & Fix Diff | Before & After Verification (`BLOCKED → PASS`) |
+|---|---|
+| ![Findings Masked Diff](docs/assets/02_findings_masked_diff.png) | ![Verify Pass](docs/assets/03_verify_blocked_to_pass.png) |
 
 ---
 
@@ -140,6 +154,7 @@ npm run build
 
 ---
 
-## License
+## License & Attribution
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE).  
+Upstream origin: [`yasheswar/RepoSentry`](https://github.com/yasheswar/RepoSentry) · Interview showcase, live E2E verification, and engineering case study maintained by [Rudra Pratap Singh (`2007-RPS`)](https://github.com/2007-RPS).
