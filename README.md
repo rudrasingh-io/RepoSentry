@@ -6,13 +6,9 @@
 
 *Audit source code, secrets, deployment/CI configs, and transitive dependencies into one evidence-backed ship decision—without executing uploaded code or leaking secrets to external APIs.*
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-reposentry--psi.vercel.app-0F766E)](https://reposentry-psi.vercel.app)
-[![Tests](https://img.shields.io/badge/Backend%20Tests-29%20Passing-0F766E)](#verification--tests)
-[![Frontend](https://img.shields.io/badge/Frontend%20Build-React%20%2B%20Vite%20%2B%20Tailwind-141413)](#tech-stack)
-[![Zero Execution](https://img.shields.io/badge/Static%20Sandbox-Zero%20Code%20Execution-0F766E)](#security-guarantees)
-[![License](https://img.shields.io/badge/License-MIT-6B6B65)](LICENSE)
+[**Live Demo**](https://reposentry-psi.vercel.app) · [Engineering Journey & Trade-offs](docs/ENGINEERING_JOURNEY.md) · [Architecture](docs/ARCHITECTURE.md) · [Security Rules](docs/SECURITY_RULES.md) · [Quick Start](#quick-start) · [Deployment](#deployment)
 
-[**Live App**](https://reposentry-psi.vercel.app) · [Engineering Journey](docs/ENGINEERING_JOURNEY.md) · [Architecture](docs/ARCHITECTURE.md) · [Security Rules Reference](docs/SECURITY_RULES.md) · [Quick Start](#quick-start) · [Deployment](#deployment)
+**Key Proof:** `29` Pytest + `2` Vitest tests · Zero code execution · Fail-closed ZIP sandbox · MIT License
 
 </div>
 
@@ -80,6 +76,16 @@ flowchart LR
 - **Zero External LLM Transmission:** All scanning and remediation generation runs locally with no uploaded code sent to external AI services.
 - **Secret Redaction:** Raw token values are masked immediately upon detection and replaced with SHA-256 fingerprints in SQLite and exported reports.
 - **Fail-Closed Archive Sandbox:** Enforces Zip-Slip (`..`, absolute paths, null bytes), empty/corrupt archive rejection (`ZIP_EMPTY`, `INVALID_ZIP`), symlink rejection (`ZIP_SYMLINK_REJECTED` with explicit opt-in `skip_symlinks=true` UI retry), `10 MB` upload / `25 MB` extracted / `500`-file / `1 MB` per-file caps, and automatic temporary directory cleanup.
+
+---
+
+## Engineering Trade-offs
+
+- **Zero execution (`ast.parse()` / regex / YAML) over container sandboxing:** Prevents RCE during untrusted archive scans and keeps sample scans in single-digit milliseconds, at the tradeoff of not detecting purely dynamic runtime exploits.
+- **Fail-closed ZIP guard with explicit `skip_symlinks` opt-in:** Blocks Zip-Slip, bombs, and symlinks by default (`400`/`413`) while still letting engineers audit real-world repos like `psf/requests` safely.
+- **Local deterministic engine over external LLM calls:** Ensures source code and masked/SHA-256-fingerprinted secrets never leave the deployment boundary.
+
+Full write-up: **[docs/ENGINEERING_JOURNEY.md](docs/ENGINEERING_JOURNEY.md)**.
 
 ---
 
