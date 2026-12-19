@@ -3,7 +3,7 @@
 **Project:** RepoSentry — Deterministic Pre-Deployment Release Readiness Gate  
 **Live Deployment:** [reposentry-psi.vercel.app](https://reposentry-psi.vercel.app)  
 **Track / Context:** Built for **Technoverse · Solvex (Theme 04: Cybersecurity, Privacy and Digital Trust)**  
-**Maintainer / Fork Showcase:** [Rudra Pratap Singh (`2007-RPS`)](https://github.com/2007-RPS) · Upstream: [yasheswar/RepoSentry](https://github.com/yasheswar/RepoSentry)
+**Maintainer / Fork Showcase:** [Rudra Pratap Singh (`rudrasingh-io`)](https://github.com/rudrasingh-io) · Upstream: [yasheswar/RepoSentry](https://github.com/yasheswar/RepoSentry)
 
 ---
 

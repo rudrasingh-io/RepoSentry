@@ -163,4 +163,4 @@ npm run build
 ## License & Attribution
 
 Released under the [MIT License](LICENSE).  
-Upstream origin: [`yasheswar/RepoSentry`](https://github.com/yasheswar/RepoSentry) · Interview showcase, live E2E verification, and engineering case study maintained by [Rudra Pratap Singh (`2007-RPS`)](https://github.com/2007-RPS).
+Upstream origin: [`yasheswar/RepoSentry`](https://github.com/yasheswar/RepoSentry) · Interview showcase, live E2E verification, and engineering case study maintained by [Rudra Pratap Singh (`rudrasingh-io`)](https://github.com/rudrasingh-io).
